@@ -23,6 +23,12 @@ I enjoy exploring data, discovering meaningful patterns and developing solutions
 
 Analysed approximately 950,000 order records to identify fraud patterns across payment methods, order values and monthly trends. Developed an automated workflow using Prefect to execute SQL queries, refresh data and generate visualisations, reducing repetitive manual reporting tasks.
 
+### 🤖 [UiPath Data Analytics Automation](https://github.com/loxinyi/uipath-data-analytics-automation)
+
+**UiPath | RPA | Python | Workflow Automation**
+
+Explored Robotic Process Automation through my Programming for Data Analytics module. Configured UiPath workflows for automated dataset downloads, Python script integration and email reporting, gaining practical exposure to automating repetitive tasks.
+
 ### 🚌 [Singapore Bus Ridership & Business Opportunity Analysis](https://github.com/loxinyi/singapore-bus-ridership-analysis)
 
 **Python | Pandas | Tableau**
